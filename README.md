@@ -1,6 +1,8 @@
 # Diffusion-based Decoupled Deterministic and Uncertain Framework for Probabilistic MTS Forecasting
 The repo is the official implementation for the paper: [Diffusion-based Decoupled Deterministic and Uncertain Framework for Probabilistic MTS Forecasting](https://openreview.net/forum?id=HdUkF1Qk7g)
 
+## We are currently optimizing the D3U code and will soon update a more user-friendly version.
+
 ## Overall Architecture
 ![Logo](./figure/D3U.png)
 ## Usage
